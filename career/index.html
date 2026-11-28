@@ -7,6 +7,8 @@
 <meta name="description" content="Experience, projects, and education. Forward Deployed Engineer at WebMD / Medscape building production AI systems for regulated enterprise workflows.">
 <link rel="canonical" href="https://akhilvasvani.com/career">
 <link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/career.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -20,260 +22,356 @@
 </nav>
 
 <main>
-<header class="page-head shell">
+<header class="page-head shell shell--career">
   <div class="eyebrow">Career</div>
   <h1 class="page-title">Experience, projects, and education</h1>
 </header>
 
+<div class="career-grid shell shell--career">
+
 <!-- Timeline -->
-<section class="page-section shell" id="experience">
+<section class="page-section" id="experience">
   <div class="eyebrow">Experience</div>
   <h2 class="page-section-title">Where I worked</h2>
 
-  <div class="career-list">
-    <div class="career-row">
-      <div class="career-date mono">2026 — Present</div>
-      <div>
-        <div class="career-role-line">
-          <div class="career-role">Forward Deployed Engineer <span class="career-org">· WebMD / Medscape</span></div>
-          <div class="career-loc">New York, NY</div>
-        </div>
-        <p class="career-desc">I sat shoulder-to-shoulder with functional subject matter experts across Legal, Editorial, Engineering, Operations, and beyond to deeply understand their workflows, then designed, prototyped, and delivered the technical solutions that changed how those teams operate.</p>
-        <div class="tags">
-          <span class="tag">Gemini</span><span class="tag">Vercel</span><span class="tag">LangGraph</span><span class="tag">Agent Pipelines</span>
+  <ol class="career-timeline">
+    <li class="career-item is-current" data-reveal>
+      <span class="career-node" aria-hidden="true"></span>
+      <div class="career-head">
+        <div class="career-role">Forward Deployed Engineer <span class="career-org">· WebMD / Medscape</span></div>
+        <div class="career-date career-date-pill mono">2026 — Present</div>
+      </div>
+      <div class="career-loc">New York, NY</div>
+      <button type="button" class="career-toggle" aria-expanded="true" aria-controls="role-fde">– Close</button>
+      <div class="career-details" id="role-fde">
+        <div class="career-details-inner">
+          <p class="career-desc">I sat shoulder-to-shoulder with functional subject matter experts across Legal, Editorial, Engineering, Operations, and beyond to deeply understand their workflows, then designed, prototyped, and delivered the technical solutions that changed how those teams operate.</p>
+          <div class="tags">
+            <span class="tag">Gemini</span><span class="tag">Vercel</span><span class="tag">LangGraph</span><span class="tag">Agent Pipelines</span>
+          </div>
         </div>
       </div>
+    </li>
+
+    <li class="career-item" data-reveal>
+      <span class="career-node" aria-hidden="true"></span>
+      <div class="career-head">
+        <div class="career-role">Technical Program Manager <span class="career-org">· WebMD / Medscape</span></div>
+        <div class="career-date career-date-pill mono">2021 — 2025</div>
+      </div>
+      <div class="career-loc">New York, NY</div>
+      <button type="button" class="career-toggle" aria-expanded="false" aria-controls="role-tpm">+ View details</button>
+      <div class="career-details" id="role-tpm">
+        <div class="career-details-inner">
+          <p class="career-desc">Directed program management for software, process, and AI automation initiatives across 4 teams in digital healthcare advertising. Acted as the liaison between engineering and business stakeholders, and owned delivery from requirements through production handoff.</p>
+          <div class="tags">
+            <span class="tag">Cross-Functional Delivery</span><span class="tag">Enterprise Systems</span><span class="tag">Production Handoff</span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="career-item" data-reveal>
+      <span class="career-node" aria-hidden="true"></span>
+      <div class="career-head">
+        <div class="career-role">Business Analyst <span class="career-org">· TCG Digital</span></div>
+        <div class="career-date career-date-pill mono">2020 — 2021</div>
+      </div>
+      <div class="career-loc">New York, NY</div>
+      <button type="button" class="career-toggle" aria-expanded="false" aria-controls="role-ba">+ View details</button>
+      <div class="career-details" id="role-ba">
+        <div class="career-details-inner">
+          <p class="career-desc">Built and delivered analytical systems for government clients. Owned requirements through production, and the accountability that came with them.</p>
+          <div class="tags">
+            <span class="tag">SQL</span><span class="tag">Client Delivery</span><span class="tag">Requirements Engineering</span>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="career-item" data-reveal>
+      <span class="career-node" aria-hidden="true"></span>
+      <div class="career-head">
+        <div class="career-role">Graduate Technical Intern <span class="career-org">· INTEL</span></div>
+        <div class="career-date career-date-pill mono">2018</div>
+      </div>
+      <div class="career-loc">Bangalore, India</div>
+      <button type="button" class="career-toggle" aria-expanded="false" aria-controls="role-intel">+ View details</button>
+      <div class="career-details" id="role-intel">
+        <div class="career-details-inner">
+          <p class="career-desc">Built a proof-of-concept AI meeting-transcription app. First production code I wrote.</p>
+          <div class="tags">
+            <span class="tag">NLP</span><span class="tag">Python</span><span class="tag">PyTorch</span>
+          </div>
+        </div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- Education -->
+<section class="page-section" id="education">
+  <div class="eyebrow">Education</div>
+  <h2 class="page-section-title">Where I studied</h2>
+
+  <div class="edu-list">
+    <div class="edu-card" data-reveal>
+      <div class="edu-school">Johns Hopkins University</div>
+      <div class="edu-detail">B.S. Electrical Engineering, <span class="edu-year">2017</span></div>
+      <div class="edu-detail">M.S. Electrical Engineering, <span class="edu-year">2018</span></div>
+      <div class="edu-detail edu-focus">Machine learning for signal processing</div>
     </div>
 
-    <div class="career-row">
-      <div class="career-date mono">2021 — 2025</div>
-      <div>
-        <div class="career-role-line">
-          <div class="career-role">Technical Program Manager <span class="career-org">· WebMD / Medscape</span></div>
-          <div class="career-loc">New York, NY</div>
-        </div>
-        <p class="career-desc">Directed program management for software, process, and AI automation initiatives across 4 teams in digital healthcare advertising. Acted as the liaison between engineering and business stakeholders, and owned delivery from requirements through production handoff.</p>
-        <div class="tags">
-          <span class="tag">Cross-Functional Delivery</span><span class="tag">Enterprise Systems</span><span class="tag">Production Handoff</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="career-row">
-      <div class="career-date mono">2020 — 2021</div>
-      <div>
-        <div class="career-role-line">
-          <div class="career-role">Business Analyst <span class="career-org">· TCG Digital</span></div>
-          <div class="career-loc">New York, NY</div>
-        </div>
-        <p class="career-desc">Built and delivered analytical systems for government clients. Owned requirements through production, and the accountability that came with them.</p>
-        <div class="tags">
-          <span class="tag">SQL</span><span class="tag">Client Delivery</span><span class="tag">Requirements Engineering</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="career-row">
-      <div class="career-date mono">2018</div>
-      <div>
-        <div class="career-role-line">
-          <div class="career-role">Graduate Technical Intern <span class="career-org">· INTEL</span></div>
-          <div class="career-loc">Bangalore, India</div>
-        </div>
-        <p class="career-desc">Built a proof-of-concept AI meeting-transcription app. First production code I wrote.</p>
-        <div class="tags">
-          <span class="tag">NLP</span><span class="tag">Python</span><span class="tag">PyTorch</span>
-        </div>
-      </div>
+    <div class="edu-card" data-reveal>
+      <div class="edu-school">Perplexity Business Fellow</div>
+      <div class="edu-detail"><span class="edu-year">2025</span></div>
     </div>
   </div>
 </section>
 
 <!-- Projects -->
-<section class="page-section shell" id="projects">
+<section class="page-section" id="projects">
   <div class="eyebrow">Projects</div>
   <h2 class="page-section-title">What I've shipped</h2>
 
-  <div class="project-list">
-    <div class="project-row">
-      <div>
-        <div class="project-title">Feedback Intake Manager (FIM)</div>
-        <p class="project-desc">Reads a client's marked-up PDF proof, suggests the team responsible for each comment, and flags missing assets or unclear instructions. An account manager reviews every suggestion before handoff.</p>
-        <p class="project-desc">I scoped the workflow with the business leads, built FIM as the sole engineer in six weeks using AI coding agents, and deployed it on WebMD's hosting platform.</p>
+  <div class="project-grid">
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Feedback Intake Manager (FIM)</h3>
+        <a href="/work/feedback-intake-manager" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">Reads a client's marked-up PDF proof, suggests the team responsible for each comment, and flags missing assets or unclear instructions. An account manager reviews every suggestion before handoff.</p>
+      <p class="project-desc">I scoped the workflow with the business leads, built FIM as the sole engineer in six weeks using AI coding agents, and deployed it on WebMD's hosting platform.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">Deployed to production</span>
           <span class="case-metric">account-manager pilot scheduled for December 2026</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/feedback-intake-manager" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/feedback-intake-manager" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Dialect Layer</div>
-        <p class="project-desc">Company-built Salesforce and Workfront MCPs kept failing on simple questions, with an error that blamed the connection. The real cause was vocabulary: Medscape describes its data in terms Salesforce doesn’t use. Built translation skills that map our internal language to the right objects and fields, cutting a 15 to 20 minute lookup to about 2. Other teams have since extended them with their own terms.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Dialect Layer</h3>
+        <a href="/work/dialect-layer" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">Company-built Salesforce and Workfront MCPs kept failing on simple questions, with an error that blamed the connection. The real cause was vocabulary: Medscape describes its data in terms Salesforce doesn’t use. Built translation skills that map our internal language to the right objects and fields, cutting a 15 to 20 minute lookup to about 2. Other teams have since extended them with their own terms.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">15–20 min → ~2 min</span>
           <span class="case-metric">1,000+ with access</span>
           <span class="case-metric">Workfront in pilot</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/dialect-layer" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/dialect-layer" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Sales Analyst Agent</div>
-        <p class="project-desc">Four analysts were hand-building monthly pharma client workbooks from a Tableau dashboard that timed out over VPN, and most clients got no reporting at all. I built a Gemini Enterprise agent that pulls the data through an MCP connection to BigQuery and formats it with per-client skills. The query is shared across clients, so the analysts can add the next one by writing a formatting skill.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Sales Analyst Agent</h3>
+        <a href="/work/sales-analyst-agent" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">Four analysts were hand-building monthly pharma client workbooks from a Tableau dashboard that timed out over VPN, and most clients got no reporting at all. I built a Gemini Enterprise agent that pulls the data through an MCP connection to BigQuery and formats it with per-client skills. The query is shared across clients, so the analysts can add the next one by writing a formatting skill.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">In production</span>
           <span class="case-metric">1 query, per-client skills</span>
           <span class="case-metric">6-month golden set</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/sales-analyst-agent" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/sales-analyst-agent" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Sound Source Localization</div>
-        <p class="project-desc">I went back to my 2018 Johns Hopkins master's project and found it had never actually computed a sound source's position, just an unreduced cloud of sample points. Audited the code, found four silent bugs, rebuilt the missing triangulation math from scratch, and measured exactly where the physics runs out in a reverberant room.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Sound Source Localization</h3>
+        <a href="/work/sound-source-localization" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">I went back to my 2018 Johns Hopkins master's project and found it had never actually computed a sound source's position, just an unreduced cloud of sample points. Audited the code, found four silent bugs, rebuilt the missing triangulation math from scratch, and measured exactly where the physics runs out in a reverberant room.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">4 silent bugs found</span>
           <span class="case-metric">77 tests passing</span>
           <span class="case-metric">Open source</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/sound-source-localization" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/sound-source-localization" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Check Your Politician</div>
-        <p class="project-desc">Campaign finance and voting records for every LA city official, side by side. Started as a one-day build at Anthropic's LA Claude Impact Lab covering three officials, then extended to the mayor and all 15 council districts, with a donor contribution map and a sourced "Ask AI" box on every official's page.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Check Your Politician</h3>
+        <a href="/work/check-your-politician" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">Campaign finance and voting records for every LA city official, side by side. Started as a one-day build at Anthropic's LA Claude Impact Lab covering three officials, then extended to the mayor and all 15 council districts, with a donor contribution map and a sourced "Ask AI" box on every official's page.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">16 LA officials tracked</span>
           <span class="case-metric">Auto-updates monthly</span>
           <span class="case-metric">Open source</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/check-your-politician" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/check-your-politician" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Helios Migration Skills</div>
-        <p class="project-desc">AI coding tools generate deployment configs that our internal platform silently discards. I got one application deployed end to end, worked backwards into a Claude Code skill pack carrying the platform's real constraints, and submitted it. The platform team adopted and extended it. I then found and fixed the bugs their extension introduced.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Helios Migration Skills</h3>
+        <a href="/work/helios-migration-skills" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">AI coding tools generate deployment configs that our internal platform silently discards. I got one application deployed end to end, worked backwards into a Claude Code skill pack carrying the platform's real constraints, and submitted it. The platform team adopted and extended it. I then found and fixed the bugs their extension introduced.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">Adopted by platform team</span>
           <span class="case-metric">2 projects debugged</span>
           <span class="case-metric">MRs accepted</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/helios-migration-skills" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/helios-migration-skills" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">BuildDiff</div>
-        <p class="project-desc">BuildDiff is a deterministic comparison platform that checks regulated web content across six layers — text, styling, markup, images, layout, and tracking links — and presents the differences through Visual, Source Code, and Overlay views. It replaced the legacy QA tooling and the manual review passes around it for copyeditors, QA validators, and front-end developers at Medscape. The comparison engine is fully deterministic, with an AI layer sitting on top read-only for triage and summarization, never as the source of truth.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">BuildDiff</h3>
+        <a href="/work/builddiff" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">BuildDiff is a deterministic comparison platform that checks regulated web content across six layers — text, styling, markup, images, layout, and tracking links — and presents the differences through Visual, Source Code, and Overlay views. It replaced the legacy QA tooling and the manual review passes around it for copyeditors, QA validators, and front-end developers at Medscape. The comparison engine is fully deterministic, with an AI layer sitting on top read-only for triage and summarization, never as the source of truth.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">90% fewer missed edits</span>
           <span class="case-metric">$300K annual savings</span>
           <span class="case-metric">In production</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/builddiff" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/builddiff" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Prompt Coach</div>
-        <p class="project-desc">After running an AI literacy camp, someone told me the training was useful but she still didn't know which tool to pick or how to write a prompt worth running. Built a Gemini Gem that takes a plain request and returns three rewritten prompts plus a recommended model tier and mode, with the environment knowledge in a replaceable skills file. Three options rather than one, because the comparison is what teaches.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Prompt Coach</h3>
+        <a href="/work/prompt-coach" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">After running an AI literacy camp, someone told me the training was useful but she still didn't know which tool to pick or how to write a prompt worth running. Built a Gemini Gem that takes a plain request and returns three rewritten prompts plus a recommended model tier and mode, with the environment knowledge in a replaceable skills file. Three options rather than one, because the comparison is what teaches.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">5,000 with access</span>
           <span class="case-metric">20–200 daily active</span>
           <span class="case-metric">3 rewrites per request</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/prompt-coach" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/prompt-coach" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">Perplexity Enterprise Pro Rollout</div>
-        <p class="project-desc">Rolled out an enterprise AI platform to 100+ active users across seven business units, then built the seven workflows that made it stick. Highlights include an autonomous M&amp;A due-diligence agent that replaced a six-week manual process with a 3-hour run.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">Perplexity Enterprise Pro Rollout</h3>
+        <a href="/work/perplexity" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">Rolled out an enterprise AI platform to 100+ active users across seven business units, then built the seven workflows that made it stick. Highlights include an autonomous M&amp;A due-diligence agent that replaced a six-week manual process with a 3-hour run.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">10,523 hrs/yr</span>
           <span class="case-metric">7 workflows shipped</span>
           <span class="case-metric">6 wks → 3 hrs</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/perplexity" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/perplexity" class="link-arrow cs-cta">View case study →</a>
-      </div>
-    </div>
+    </article>
 
-    <div class="project-row">
-      <div>
-        <div class="project-title">NBE Agent Fleet</div>
-        <p class="project-desc">My first agent system. Nine agents automating campaign operations at WebMD / Medscape: file reprocessing, delivery auditing, engagement tracking, compliance validation. Where I learned that the hard part of running agents in production is rate limits and partial state, not prompting.</p>
+    <article class="project-card" data-reveal>
+      <div class="project-card-head">
+        <h3 class="project-title">NBE Agent Fleet</h3>
+        <a href="/work/nbe-agent-fleet" class="project-card-arrow" tabindex="-1" aria-hidden="true">↗</a>
+      </div>
+      <p class="project-desc">My first agent system. Nine agents automating campaign operations at WebMD / Medscape: file reprocessing, delivery auditing, engagement tracking, compliance validation. Where I learned that the hard part of running agents in production is rate limits and partial state, not prompting.</p>
+      <div class="project-card-foot">
         <div class="project-metrics">
           <span class="case-metric">3,074 hrs/yr</span>
           <span class="case-metric">~1.5 FTE returned</span>
           <span class="case-metric">99.5% avg reduction</span>
         </div>
+        <div class="project-cta">
+          <a href="/work/nbe-agent-fleet" class="link-arrow cs-cta">View case study →</a>
+        </div>
       </div>
-      <div class="project-cta">
-        <a href="/work/nbe-agent-fleet" class="link-arrow cs-cta">View case study →</a>
-      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="page-section" id="skills">
+  <div class="eyebrow">Skills</div>
+  <h2 class="page-section-title">What I work with</h2>
+
+  <div class="skill-groups">
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">Programming languages</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">Python</li><li class="skill-chip">TypeScript</li><li class="skill-chip">SQL</li><li class="skill-chip">Bash</li><li class="skill-chip">React</li><li class="skill-chip">Node.js</li>
+      </ul>
+    </div>
+
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">AI / ML / LLM concepts</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">Agents &amp; multi-agent systems</li><li class="skill-chip">LLM / generative AI</li><li class="skill-chip">RAG</li><li class="skill-chip">Embeddings &amp; vector search</li><li class="skill-chip">MCP</li><li class="skill-chip">Agent skills</li><li class="skill-chip">Prompt engineering</li><li class="skill-chip">Evals &amp; golden sets</li><li class="skill-chip">Guardrails</li><li class="skill-chip">Human-in-the-loop review</li><li class="skill-chip">NLP</li>
+      </ul>
+    </div>
+
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">Cloud &amp; infrastructure</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">Google Cloud</li><li class="skill-chip">AWS</li><li class="skill-chip">Docker</li><li class="skill-chip">Kubernetes</li><li class="skill-chip">Vercel</li><li class="skill-chip">CI/CD</li><li class="skill-chip">GitHub Actions</li>
+      </ul>
+    </div>
+
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">Data / integration / frameworks</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">BigQuery</li><li class="skill-chip">PostgreSQL</li><li class="skill-chip">Salesforce</li><li class="skill-chip">Workfront</li><li class="skill-chip">API integrations</li><li class="skill-chip">Data pipelines</li><li class="skill-chip">LangChain</li><li class="skill-chip">Git</li><li class="skill-chip">Enterprise AI tooling (Claude Code, Perplexity Enterprise, Gemini Enterprise)</li>
+      </ul>
+    </div>
+
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">Security / compliance / domain</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">Regulated healthcare content</li><li class="skill-chip">Pharma MLR review workflows</li><li class="skill-chip">Deterministic QA for regulated web content</li><li class="skill-chip">HIPAA</li><li class="skill-chip">PHI / PII handling</li><li class="skill-chip">SOC 2</li>
+      </ul>
+    </div>
+
+    <div class="skill-group" data-reveal>
+      <h3 class="skill-label">Customer-facing &amp; delivery</h3>
+      <ul class="skill-chips">
+        <li class="skill-chip">Customer discovery &amp; requirements</li><li class="skill-chip">Solution architecture</li><li class="skill-chip">Embedded with SMEs</li><li class="skill-chip">End-to-end ownership</li><li class="skill-chip">Prototype to production</li><li class="skill-chip">Adoption &amp; time-to-value</li><li class="skill-chip">Automation</li><li class="skill-chip">Reusable productization</li><li class="skill-chip">Cross-functional delivery</li><li class="skill-chip">AI enablement training</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- Education -->
-<section class="page-section shell" id="education">
-  <div class="eyebrow">Education</div>
-  <h2 class="page-section-title">Where I studied</h2>
-
-  <div class="edu-row">
-    <div class="edu-school">Perplexity Business Fellow</div>
-    <div class="edu-detail">2025</div>
-  </div>
-
-  <div class="edu-row">
-    <div class="edu-school">Johns Hopkins University</div>
-    <div class="edu-detail">B.S. Electrical Engineering, 2017</div>
-    <div class="edu-detail">M.S. Electrical Engineering, 2018</div>
-    <div class="edu-detail edu-focus">Machine learning for signal processing</div>
-  </div>
-
-  <div class="career-resume">
-    <a href="/Akhil-Vasvani-Forward-Deployed-Engineer.pdf" download class="link-arrow">
-      Download résumé (PDF) ↓
-    </a>
-  </div>
-</section>
+</div>
 </main>
 
 <footer>
-  <div class="footer-status">Currently, open to Forward Deployed Engineer roles · New York, ET</div>
+  <div class="footer-status">Currently, open to Forward Deployed Engineer roles · New York, NY, ET · Travel: ~25% today</div>
 </footer>
 
 <script>
@@ -281,6 +379,31 @@ const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 8);
 }, { passive: true });
+
+// Role detail toggles
+document.querySelectorAll('.career-toggle').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? '– Close' : '+ View details';
+  });
+});
+
+// Fade-and-rise on scroll. Skipped entirely under reduced motion.
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  const items = document.querySelectorAll('[data-reveal]');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+  items.forEach((el) => { el.classList.add('reveal'); io.observe(el); });
+})();
 </script>
 </body>
 </html>
