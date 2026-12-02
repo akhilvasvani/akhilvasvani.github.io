@@ -150,7 +150,7 @@ html:not(.js) .career-toggle{display:none}
   font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;
   text-transform:uppercase;color:var(--ink-mid);
 }
-.edu-card .edu-focus{margin-top:10px}
+.edu-card .edu-focus{margin-top:10px;padding-left:16px}
 
 /* ── Skills ─────────────────────────────────────────────────── */
 .skill-groups{display:grid;gap:22px;margin-top:28px}
