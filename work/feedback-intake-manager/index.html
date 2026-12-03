@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Feedback Intake Manager: from client markup to team-ready feedback. Akhil Vasvani</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A human-reviewed AI workflow that turns marked-up PDF proofs into routed feedback teams can act on.">
+<meta name="description" content="A human-reviewed AI workflow that turns a pharma client's post-MLR feedback into work teams can act on.">
 <link rel="canonical" href="https://akhilvasvani.com/work/feedback-intake-manager">
 <link rel="stylesheet" href="../../assets/css/site.css">
 <link rel="stylesheet" href="../../assets/css/case.css">
@@ -28,7 +28,7 @@
     <header class="case-header">
       <div class="case-eyebrow">Forward Deployed Engineer</div>
       <h1 class="case-h1">Feedback Intake Manager: from client markup to team-ready feedback</h1>
-      <p class="case-oneline">A human-reviewed AI workflow that turns marked-up PDF proofs into routed feedback teams can act on.</p>
+      <p class="case-oneline">A human-reviewed AI workflow that turns a pharma client's post-MLR feedback into work teams can act on.</p>
       <dl class="spec-table">
         <div class="spec-item"><dt>Status</dt><dd>Deployed to production · account-manager pilot scheduled for December 2026</dd></div>
         <div class="spec-item"><dt>Role</dt><dd>Sole engineer, from discovery through deployment and handover</dd></div>
@@ -37,19 +37,19 @@
     </header>
 
     <div class="case-body">
-      <p>When a pharma client sends back a marked-up proof, someone at Medscape has to read every comment and work out who acts on it before anything can start.</p>
+      <p>Before a pharma client's email or site goes live, the client's medical, legal and regulatory (MLR) reviewers mark up the proof. Their review ends with an outcome that sets how much we're allowed to change. Then the marked-up PDF comes back to Medscape, and someone has to read every comment and work out who acts on it before anything can start.</p>
       <p>FIM does that first pass. It pulls the annotations out of the PDF, suggests a team for each comment, and flags unclear instructions or missing assets. An account manager reviews every suggestion before exporting an annotated proof and a revision sheet.</p>
-      <p>I scoped the workflow with the business leads, built the app with AI coding agents, deployed it on WebMD's internal hosting platform, and wrote the handover for the operations team. The December pilot will show how it does in live work.</p>
+      <p>I scoped the workflow with the business leads, wrote the spec and the merge rules the AI coding agents worked under, decided what they could merge, deployed it on WebMD's internal hosting platform, and wrote the handover for the operations team. The December pilot will show how it does in live work.</p>
 
       <h2>The problem</h2>
-      <p>Brand-review and medical-legal feedback reaches internal teams untriaged. A proof can carry 100 comments, and a large site can carry 200. Client requests sit next to reviewers' own notes, status updates, and questions nobody can act on yet.</p>
+      <p>By the time feedback reaches Medscape, the proof has already been through the client's MLR review. That raises the cost of a mistake. A change that goes beyond what MLR signed off on can mean another review round, and a comment that sits with the wrong team delays a piece that's already through review. A proof can carry 100 comments, and a large site can carry 200. Requests from the client's MLR reviewers sit next to notes, status updates, and questions nobody can act on yet.</p>
       <p>Someone has to sort those comments, find the responsible team, and check that each request says enough to execute. A comment sent to the wrong team costs another handoff. An image swap with no image attached stops work while someone chases the file.</p>
       <p>The clearest evidence was already in the files. Staff were writing "For Webservices" and "For Creative" next to comments by hand.</p>
 
       <h2>Two questions per comment</h2>
       <p>FIM asks two things about every comment: who needs to act, and is it ready to hand off?</p>
       <p>The first answer is a suggested lane: Compliance, Build edits, Creative edits, Studio for video, or Not routed. The second is a set of flags. A comment might ask for an asset nobody supplied, give an instruction too vague to execute, or turn out to be our own internal note.</p>
-      <p>Low confidence and Unclear are separate flags on purpose. Low confidence means the model isn't sure which team owns the comment. Unclear means the client hasn't said what they want. The reviewer is fixing a different problem in each case.</p>
+      <p>Low confidence and Unclear are separate flags on purpose. Low confidence means the model isn't sure which team owns the comment. Unclear means the client hasn't said what they want. The account manager is fixing a different problem in each case.</p>
       <p>The confidence score is the model's own estimate, not a calibrated probability. Suggestions below an adjustable threshold get a Low confidence flag, so they get extra attention in review.</p>
       <p>Compliance is a lane, not a user. The Compliance team doesn't work in FIM. Account managers hand Compliance work over to them.</p>
 
@@ -103,7 +103,7 @@
       <details>
         <summary>Access and retention</summary>
 
-        <p>Any active reviewer can pick up a job. Operator pages sit behind a separate admin check, and stored proofs are kept for a fixed retention period.</p>
+        <p>Any active account manager can pick up a job. Operator pages sit behind a separate admin check, and stored proofs are kept for a fixed retention period.</p>
       </details>
 
       <h2>The hard part</h2>
@@ -137,8 +137,8 @@
       <h3>Did the comments come out intact?</h3>
       <p>The 147-comment regression set and 13 golden cases run on every extraction change.</p>
       <h3>Did FIM suggest the right team and flags?</h3>
-      <p>Routing is scored offline against a labelled set built with the project lead, and a held-out set of real jobs is still growing. Lanes and flags are scored separately, only on examples with a definite human label. Examples a reviewer marked Not sure are reported on their own, with the share of the set they make up.</p>
-      <p>Every correction a reviewer makes is stored next to the original suggestion, so pilot corrections become labels for the next evaluation.</p>
+      <p>Routing is scored offline against a labelled set built with the project lead, and a held-out set of real jobs is still growing. Lanes and flags are scored separately, only on examples with a definite human label. Examples marked Not sure in review are reported on their own, with the share of the set they make up.</p>
+      <p>Every correction an account manager makes is stored next to the original suggestion, so pilot corrections become labels for the next evaluation.</p>
       <h3>Does it help with live work?</h3>
       <p>That's what the December pilot measures: correction rate, review time and downstream rework. There are no pilot outcomes yet, and offline scores can't tell you how much time FIM saves.</p>
       <p>The 30 to 40 incorporation tasks a day behind the project is an estimate. The pilot will measure the real number.</p>
