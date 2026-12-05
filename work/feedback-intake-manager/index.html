@@ -121,7 +121,7 @@
         <summary>Messy annotations</summary>
 
         <p>Client proofs mix margin notes, comment bubbles, highlights, replies and duplicates. FIM has to turn them into one clean list without losing which reply belongs to which comment.</p>
-        <p>The original PDF library had a known security flaw, so I rebuilt the reader on a patched one. I checked it against two regression proofs with 147 comments between them, plus 13 golden test cases, and its output matched the prototype's.</p>
+        <p>The original PDF library had a known security flaw, so I rebuilt the reader on a patched one. I checked it against two regression proofs with 147 comments each, plus 13 golden test cases, and its output matched the prototype's.</p>
         <p>I also added pre-push checks for the branch names and characters that had broken deployments before.</p>
       </details>
 
@@ -135,9 +135,9 @@
       <h2>Evaluation</h2>
       <p>I keep three questions apart.</p>
       <h3>Did the comments come out intact?</h3>
-      <p>The 147-comment regression set and 13 golden cases run on every extraction change.</p>
+      <p>The two 147-comment regression proofs and 13 golden cases run on every extraction change.</p>
       <h3>Did FIM suggest the right team and flags?</h3>
-      <p>Routing is scored offline against a labelled set built with the project lead, and a held-out set of real jobs is still growing. Lanes and flags are scored separately, only on examples with a definite human label. Examples marked Not sure in review are reported on their own, with the share of the set they make up.</p>
+      <p>Routing is scored offline against a labeled set built with the project lead, and a held-out set of real jobs is still growing. Lanes and flags are scored separately, only on examples with a definite human label. Examples marked Not sure in review are reported on their own, with the share of the set they make up.</p>
       <p>Every correction an account manager makes is stored next to the original suggestion, so pilot corrections become labels for the next evaluation.</p>
       <h3>Does it help with live work?</h3>
       <p>That's what the December pilot measures: correction rate, review time and downstream rework. There are no pilot outcomes yet, and offline scores can't tell you how much time FIM saves.</p>
@@ -159,7 +159,7 @@
         <ul>
           <li>Six weeks of build, active on 34 separate days</li>
           <li>18 database migrations, applied by hand in two environments</li>
-          <li>A 147-comment extraction regression set and 13 golden test cases</li>
+          <li>Two 147-comment extraction regression proofs and 13 golden test cases</li>
           <li>Deployed to production, with a handover runbook for the operations team</li>
         </ul>
       </details>
