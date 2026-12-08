@@ -37,18 +37,19 @@
     </header>
 
     <div class="case-body">
-      <p>Before a pharma client's email or site goes live, the client's medical, legal and regulatory (MLR) reviewers mark up the proof. Their review ends with an outcome that sets how much we're allowed to change. Then the marked-up PDF comes back to Medscape, and someone has to read every comment and work out who acts on it before anything can start.</p>
+      <p>Before a pharma client's drug campaign runs, every email and web page in it goes through medical, legal and regulatory (MLR) review, the standard check for anything that promotes a prescription drug. Medscape builds those emails and pages from the client's creative and sends back a PDF of the build, called a proof. The client's MLR reviewers mark it up, and their review ends with an outcome that sets how far later edits can go. Then the marked-up PDF comes back to Medscape, and an account manager has to work through every comment before anything can start.</p>
       <p>FIM does that first pass. It pulls the annotations out of the PDF, suggests a team for each comment, and flags unclear instructions or missing assets. An account manager reviews every suggestion before exporting an annotated proof and a revision sheet.</p>
       <p>I scoped the workflow with the business leads, wrote the spec and the merge rules the AI coding agents worked under, decided what they could merge, deployed it on WebMD's internal hosting platform, and wrote the handover for the operations team. The December pilot will show how it does in live work.</p>
 
       <h2>The problem</h2>
-      <p>By the time feedback reaches Medscape, the proof has already been through the client's MLR review. That raises the cost of a mistake. A change that goes beyond what MLR signed off on can mean another review round, and a comment that sits with the wrong team delays a piece that's already through review. A proof can carry 100 comments, and a large site can carry 200. Requests from the client's MLR reviewers sit next to notes, status updates, and questions nobody can act on yet.</p>
-      <p>Someone has to sort those comments, find the responsible team, and check that each request says enough to execute. A comment sent to the wrong team costs another handoff. An image swap with no image attached stops work while someone chases the file.</p>
+      <p>A proof can carry 100 comments, and a large site can carry 200. Requests from the client's MLR reviewers sit next to notes, status updates, and questions nobody can act on yet. The account manager sorts them by hand, finds the team responsible for each, and checks that each request says enough to execute.</p>
+      <p>Mistakes are expensive here. A change that goes beyond what MLR signed off on can mean another review round, and every round means another build and another wait on the client. A comment sent to the wrong team costs another handoff. An unclear comment, or an image swap with no image attached, stops work while the question goes back to the client.</p>
       <p>The clearest evidence was already in the files. Staff were writing "For Webservices" and "For Creative" next to comments by hand.</p>
+      <p>FIM is scoped to that intake step. It gets feedback ready to act on. It doesn't make the edits.</p>
 
       <h2>Two questions per comment</h2>
       <p>FIM asks two things about every comment: who needs to act, and is it ready to hand off?</p>
-      <p>The first answer is a suggested lane: Compliance, Build edits, Creative edits, Studio for video, or Not routed. The second is a set of flags. A comment might ask for an asset nobody supplied, give an instruction too vague to execute, or turn out to be our own internal note.</p>
+      <p>The first answer is a suggested lane: Compliance, Build edits, Creative edits, Studio for video, or Not routed. The second is a set of flags. A comment might ask for an asset nobody supplied, give an instruction too vague to execute, or turn out to be Medscape's own internal note.</p>
       <p>Low confidence and Unclear are separate flags on purpose. Low confidence means the model isn't sure which team owns the comment. Unclear means the client hasn't said what they want. The account manager is fixing a different problem in each case.</p>
       <p>The confidence score is the model's own estimate, not a calibrated probability. Suggestions below an adjustable threshold get a Low confidence flag, so they get extra attention in review.</p>
       <p>Compliance is a lane, not a user. The Compliance team doesn't work in FIM. Account managers hand Compliance work over to them.</p>
@@ -67,7 +68,7 @@
 
       <h2>Dropped, not deleted</h2>
       <p>Some comments need no action. FIM marks those as dropped from the action list, using written rules I worked out with the project lead from historical proofs. A dropped comment stays visible in its own section and can be restored. The account manager confirms the dropped batch before completing the round, and the spreadsheet export records every comment's outcome, dropped ones included.</p>
-      <p>Deterministic rules run first. A model steps in only when a rule can't read the meaning. New rules run in shadow before they touch a live round. Compliance comments and our own internal notes are never dropped without a person.</p>
+      <p>Deterministic rules run first. A model steps in only when a rule can't read the meaning. New rules run in shadow before they touch a live round. Compliance comments and Medscape's own internal notes are never dropped without a person.</p>
 
       <h2>Comparing models without touching the review</h2>
       <p>Claude Sonnet 5.5 handles routing and the drop rules that need a model. I also tested other models, such as Jev and Haiku 5.5, and built an optional shadow mode that records another model's output next to Sonnet 5.5's without changing anything the account manager sees.</p>
